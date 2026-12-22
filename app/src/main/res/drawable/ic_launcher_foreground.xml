@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer metallic ring -->
+    <path
+        android:pathData="M54,23 A31,31 0 1,1 53.99,23 Z"
+        android:strokeWidth="3.2"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="23"
+                android:startY="23"
+                android:endX="85"
+                android:endY="85">
+                <item android:offset="0" android:color="#FFD54F" />
+                <item android:offset="0.5" android:color="#FFFFFF" />
+                <item android:offset="1" android:color="#64B5F6" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner optical glass -->
+    <path android:pathData="M54,31 A23,23 0 1,1 53.99,31 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="46"
+                android:centerY="46"
+                android:gradientRadius="28">
+                <item android:offset="0" android:color="#2E3B55" />
+                <item android:offset="0.55" android:color="#101828" />
+                <item android:offset="1" android:color="#04060A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Center core lens -->
+    <path android:pathData="M54,41 A13,13 0 1,1 53.99,41 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="50"
+                android:centerY="49"
+                android:gradientRadius="16">
+                <item android:offset="0" android:color="#64B5F6" />
+                <item android:offset="0.35" android:color="#1E3A8A" />
+                <item android:offset="1" android:color="#020308" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Gold Live dot accent -->
+    <path
+        android:pathData="M54,50 A4,4 0 1,1 53.99,50 Z"
+        android:fillColor="#0B1020" />
+
+    <!-- Specular sapphire glint -->
+    <path
+        android:pathData="M47,42 A5.5,3.5 0 1,1 46.99,42 Z"
+        android:fillColor="#99FFFFFF" />
+    <path
+        android:pathData="M62,62 A2.2,2.2 0 1,1 61.99,62 Z"
+        android:fillColor="#88FFD54F" />
+    <path
+        android:pathData="M78,30 A3.2,3.2 0 1,1 77.99,30 Z"
+        android:fillColor="#FFD54F" />
+</vector>
